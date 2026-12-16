@@ -1,0 +1,9 @@
+#!/bin/sh
+# Lançador do ARA 213 — Moderação Justa. Usa o binário de release se
+# existir; senão compila com o cargo do sistema (zero crates externas).
+set -eu
+RAIZ=$(CDPATH= cd -- "$(dirname -- "$0")/.." && pwd)
+BIN="$RAIZ/target/release/ara213"
+if [ -x "$BIN" ]; then exec "$BIN" "$@"; fi
+cd "$RAIZ"
+exec cargo run --release --quiet -- "$@"
