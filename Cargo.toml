@@ -1,0 +1,18 @@
+[package]
+name = "ara213"
+version = "1.0.0"
+edition = "2021"
+description = "ARA 213 Moderação Justa — regras, conflitos e segurança em comunidades, local e sem crates externas"
+license = "MIT"
+
+[lib]
+name = "ara213"
+path = "src/lib.rs"
+
+[[bin]]
+name = "ara213"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+debug = false
