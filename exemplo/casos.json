@@ -1,0 +1,13 @@
+{
+  "comunidade": "Fórum de Fotografia Serra (fictício)",
+  "regras": [
+    {"id": "R1", "titulo": "Crítica à foto, nunca à pessoa", "severidade": 3},
+    {"id": "R2", "titulo": "Sem vender equipamento fora do tópico de classificados", "severidade": 2},
+    {"id": "R3", "titulo": "Segurança: sem expor localização exata de terceiros", "severidade": 5}
+  ],
+  "casos": [
+    {"id": "F-01", "autor": "participante-lente", "regra": "R1", "descricao": "Chamou o autor da foto de amador sem talento.", "reincidencia": 1, "denuncias": 4, "atenuante": false},
+    {"id": "F-02", "autor": "participante-tripé", "regra": "R2", "descricao": "Anunciou uma lente no tópico de paisagens.", "reincidencia": 0, "denuncias": 1, "atenuante": true},
+    {"id": "F-03", "autor": "participante-flash", "regra": "R3", "descricao": "Postou o endereço da casa de outro membro.", "reincidencia": 0, "denuncias": 7, "atenuante": false}
+  ]
+}
